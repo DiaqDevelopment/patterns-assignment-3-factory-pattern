@@ -71,7 +71,7 @@ public class FactoryTest {
         assert (ram instanceof Memory[]);
         assert (ram.length == 4);
         assert (ram[0] instanceof EightGBRam);
-        assert  (intelGamingComputerComponentFactory.selectGraphicsCard() instanceof NVidiaGraphicsCard);
+        assert  (intelGamingComputerComponentFactory.selectGraphicsCard() instanceof NvidiaGraphicsCard);
         assert (intelGamingComputerComponentFactory.selectProcessor() instanceof IntelFastProcessor);
         Storage[] storage = intelGamingComputerComponentFactory.selectStorage(StorageType.SolidStateDrive, StorageType.HardDrive);
         assert (storage[0] instanceof SSD);
