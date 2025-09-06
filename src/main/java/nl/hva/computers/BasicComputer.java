@@ -7,11 +7,12 @@ public class BasicComputer extends Computer {
     public BasicComputer(ComputerComponentFactory factory) {
         super(factory);
 
-        this.setName(ComputerTypes.BASIC_COMPUTER);
+        this.setName("Intel Basic PC");
     }
 
     @Override
     public void prepare() {
+        System.out.printf("Building %s\n", this.getName());
         this.computerCase = computerComponentFactory.selectCase();
         this.motherBoard = computerComponentFactory.selectMotherBoard();
         this.processor = computerComponentFactory.selectProcessor();

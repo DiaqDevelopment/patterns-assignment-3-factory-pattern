@@ -7,11 +7,12 @@ public class GamingComputer extends Computer {
     public GamingComputer(ComputerComponentFactory factory) {
         super(factory);
 
-        this.setName(ComputerTypes.GAMING_COMPUTER);
+        this.setName("Intel Gaming PC");
     }
 
     @Override
     public void prepare() {
+        System.out.printf("Building %s\n", this.getName());
         this.computerCase = computerComponentFactory.selectCase();
         this.motherBoard = computerComponentFactory.selectMotherBoard();
         this.processor = computerComponentFactory.selectProcessor();
