@@ -3,11 +3,11 @@ package nl.hva.computers;
 import nl.hva.components.StorageType;
 import nl.hva.factories.ComputerComponentFactory;
 
-public class BasicComputer extends Computer {
-    public BasicComputer(ComputerComponentFactory factory) {
+public class IntelGamingComputer extends Computer {
+    public IntelGamingComputer(ComputerComponentFactory factory) {
         super(factory);
 
-        this.setName("Intel Basic PC");
+        this.setName("Intel Gaming PC");
     }
 
     @Override
@@ -17,7 +17,7 @@ public class BasicComputer extends Computer {
         this.motherBoard = computerComponentFactory.selectMotherBoard();
         this.processor = computerComponentFactory.selectProcessor();
         this.memory = computerComponentFactory.selectMemory();
-        this.storage = computerComponentFactory.selectStorage(StorageType.HardDrive);
+        this.storage = computerComponentFactory.selectStorage(StorageType.SolidStateDrive, StorageType.HardDrive);
         this.graphicsCard = computerComponentFactory.selectGraphicsCard();
         this.powerSupply = computerComponentFactory.selectPowerSupply();
     }
