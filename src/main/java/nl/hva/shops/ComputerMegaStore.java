@@ -9,10 +9,8 @@ public class ComputerMegaStore {
         ComputerShop amdShop = new AMDComputerShop();
 
         Computer intelBasic = intelShop.prepareComputer(ComputerTypes.BASIC_COMPUTER);
-        Computer amdBasic = amdShop.prepareComputer(ComputerTypes.BASIC_COMPUTER);
-
         System.out.println(intelBasic);
+        Computer amdBasic = amdShop.prepareComputer(ComputerTypes.BASIC_COMPUTER);
         System.out.println(amdBasic);
-
     }
 }
