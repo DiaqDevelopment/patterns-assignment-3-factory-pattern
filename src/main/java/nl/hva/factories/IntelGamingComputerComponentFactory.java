@@ -5,36 +5,52 @@ import nl.hva.components.*;
 public class IntelGamingComputerComponentFactory implements ComputerComponentFactory {
     @Override
     public ComputerCase selectCase() {
-        return null;
+        return new GamingComputerCase();
     }
 
     @Override
     public PowerSupply selectPowerSupply() {
-        return null;
+        return new GamingPowerSupply();
     }
 
     @Override
     public Processor selectProcessor() {
-        return null;
+        return new IntelFastProcessor();
     }
 
     @Override
     public MotherBoard selectMotherBoard() {
-        return null;
+        return new IntelMotherBoard();
     }
 
     @Override
     public Memory[] selectMemory() {
-        return new Memory[0];
+        return new Memory[]{new EightGBRam(), new EightGBRam(), new EightGBRam(), new EightGBRam()};
     }
 
     @Override
     public GraphicsCard selectGraphicsCard() {
-        return null;
+        return new NvidiaGraphicsCard();
     }
 
     @Override
     public Storage[] selectStorage(StorageType... type) {
-        return new Storage[0];
+        Storage[] storageArray = new Storage[type.length];
+
+        for (int i = 0; i < type.length; i++) {
+            switch (type[i]) {
+                case HardDrive:
+                    storageArray[i] = new HardDrive();
+                    break;
+                case SolidStateDrive:
+                    storageArray[i] = new SSD();
+                    break;
+                default:
+                    storageArray[i] = null;
+                    break;
+            }
+        }
+
+        return storageArray;
     }
 }
