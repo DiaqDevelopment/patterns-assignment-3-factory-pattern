@@ -4,7 +4,7 @@ import nl.hva.computers.Computer;
 import nl.hva.computers.ComputerTypes;
 
 public class ComputerMegaStore {
-    public static void main(String args[]){
+    public static void main(String[] args){
         ComputerShop intelShop = new IntelComputerShop();
         ComputerShop amdShop = new AMDComputerShop();
 
