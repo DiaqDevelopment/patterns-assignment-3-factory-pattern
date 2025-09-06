@@ -16,7 +16,7 @@ public class GamingComputer extends Computer {
         this.motherBoard = computerComponentFactory.selectMotherBoard();
         this.processor = computerComponentFactory.selectProcessor();
         this.memory = computerComponentFactory.selectMemory();
-        this.storage = computerComponentFactory.selectStorage(StorageType.HardDrive, StorageType.SolidStateDrive);
+        this.storage = computerComponentFactory.selectStorage(StorageType.SolidStateDrive, StorageType.HardDrive);
         this.graphicsCard = computerComponentFactory.selectGraphicsCard();
         this.powerSupply = computerComponentFactory.selectPowerSupply();
     }
