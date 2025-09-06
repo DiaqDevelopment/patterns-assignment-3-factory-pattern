@@ -116,13 +116,16 @@ public class FactoryTest {
 
     @Test
     void computer_is_prepared_correctly(){
+        String expected = "--- Making an Intel Basic PC ---" + ls +
+                "Building Intel Basic PC" + ls +
+                "Boot up test" + ls +
+                "Running the computer for 60 minutes" + ls +
+                "Place computer in computer shop box";
+
         Computer intelPC = intelShop.prepareComputer(ComputerTypes.BASIC_COMPUTER);
-        assertEquals("--- Making an Intel Basic PC ---" +ls+
-                "Building Intel Basic PC" +ls+
-                "Boot up test" + ls+
-                "Running the computer for 60 minutes" + ls+
-                "Place computer in computer shop box", outputStreamCaptor.toString().trim());
+        String actual = outputStreamCaptor.toString().trim();
 
+        // Normalize both strings by replacing all line separators with a single character
+        assertEquals(expected.replace("\r\n", "\n"), actual.replace("\r\n", "\n"));
     }
-
 }
