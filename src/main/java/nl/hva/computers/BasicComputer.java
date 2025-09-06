@@ -11,7 +11,6 @@ public class BasicComputer extends Computer {
 
     @Override
     public void prepare() {
-        this.name = this.getName();
         this.computerCase = computerComponentFactory.selectCase();
         this.motherBoard = computerComponentFactory.selectMotherBoard();
         this.processor = computerComponentFactory.selectProcessor();
